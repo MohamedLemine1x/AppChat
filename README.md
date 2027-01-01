@@ -414,11 +414,6 @@ Error: Email verification failed
           <img src="https://img.shields.io/badge/Discussions-Ask%20Question-blue?style=for-the-badge&logo=github" alt="Discussions">
         </a>
       </td>
-      <td align="center">
-        <a href="mailto:mohamedlemine1x@gmail.com">
-          <img src="https://img.shields.io/badge/Email-Contact-orange?style=for-the-badge&logo=gmail" alt="Email">
-        </a>
-      </td>
     </tr>
   </table>
 </div>
@@ -432,7 +427,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ```
 MIT License
 
-Copyright (c) 2024 Mohamed Lemine
+Copyright (c) 2024 MohamedLemine1x
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -458,7 +453,7 @@ copies or substantial portions of the Software.
 
 <div align="center">
   <h3>⭐ If you found this project helpful, please give it a star! ⭐</h3>
-  <p>Made with ❤️ by <a href="https://github.com/MohamedLemine1x">Mohamed Lemine</a></p>
+  <p>Made with ❤️ by <a href="https://github.com/MohamedLemine1x">MohamedLemine1x</a></p>
   
   <i>This application is for educational purposes and demonstrates real-time chat functionality using Firebase and Java Swing.</i>
 </div>
